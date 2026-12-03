@@ -1,0 +1,43 @@
+src/freehand/web/app.js
+  s_07e062a2360e70::t_503f0971abd70f 5286-5288,5294-5296
+  s_07e062a2360e70::t_40937408f1d25e 204-229,231-233,239-242,260
+  s_07e062a2360e70::t_4cc97c8a8a95b8 513
+src/freehand/web/i18n.js
+  s_07e062a2360e70::t_2d2fa4041e0c2e 444-445
+tests/test_web_model_settings.py
+  s_07e062a2360e70::t_6568ac847eba27 37-42
+  s_07e062a2360e70::t_d3402433181e25 291,295
+  s_07e062a2360e70::t_896473df4a49b6 597,599-600,610,612
+  s_07e062a2360e70::t_35747a2f9a2dfa 230,245
+  s_07e062a2360e70::t_4f3beee5f160b6 542-596,598,601-609,611,613-618
+  s_07e062a2360e70::t_36ef47e78e6802 214
+  s_07e062a2360e70::t_d1b9fb723caa1d 157,164
+src/freehand/web/app.css
+  s_07e062a2360e70::t_de430c8f5367c8 1098
+  s_07e062a2360e70::t_5cfaf6a4707004 534-543
+src/freehand/web/workbench.js
+  s_07e062a2360e70::t_64d6a21e2d5f24 1570
+  s_07e062a2360e70::t_775cbe7d9417c4 1617-1620
+  s_07e062a2360e70::t_d788da69c8f068 1734-1735,1738-1742,1745,1748
+  s_07e062a2360e70::t_bd6b2978632e72 1186-1188,1199-1208
+  s_07e062a2360e70::t_15ab7467e75ccb 1280,1282-1283,1292-1299,1305,1318-1335,1342,1348-1351
+  s_07e062a2360e70::t_46eaae12be1132 1140-1141
+CHANGELOG.md
+  s_07e062a2360e70::t_d348b4ed581a70 13-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "77a7b4bac7093be3eb2eb1d4c750b1b4ce5c9767",
+  "prompts": {},
+  "sessions": {
+    "s_07e062a2360e70": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ef4e9749-93ec-4f39-a3cf-e8ae94608029",
+        "model": "headless"
+      },
+      "human_author": "xfkwang <xfkwang@tencent.com>"
+    }
+  }
+}
