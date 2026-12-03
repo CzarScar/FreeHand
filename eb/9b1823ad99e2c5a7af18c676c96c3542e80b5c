@@ -1,0 +1,28 @@
+CHANGELOG.md
+  h_1811edeb079ef8 20-21
+docs/specs/custom-chat-default-model.md
+  h_1811edeb079ef8 1-184
+src/freehand/connections.py
+  h_1811edeb079ef8 121,144-160,169-175,205-206
+src/freehand/web/app.js
+  h_1811edeb079ef8 574-586
+src/freehand/web/workbench.js
+  h_1811edeb079ef8 1196-1201,1437-1454,1597-1602,1900-1910
+src/freehand/workbench.py
+  h_1811edeb079ef8 449
+tests/test_connections.py
+  h_1811edeb079ef8 282-368
+tests/test_web_model_settings.py
+  h_1811edeb079ef8 158-159,537-748
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "eb9b1823ad99e2c5a7af18c676c96c3542e80b5c",
+  "prompts": {},
+  "humans": {
+    "h_1811edeb079ef8": {
+      "author": "xfkwang <xfkwang@tencent.com>"
+    }
+  }
+}
