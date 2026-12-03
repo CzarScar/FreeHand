@@ -1,0 +1,14 @@
+src/freehand/web/workbench.js
+  h_1811edeb079ef8 1720-1723
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "95fe74e4898ac5f068103ccdf2930f8bdfc08296",
+  "prompts": {},
+  "humans": {
+    "h_1811edeb079ef8": {
+      "author": "xfkwang <xfkwang@tencent.com>"
+    }
+  }
+}
